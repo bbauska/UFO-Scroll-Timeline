@@ -48,8 +48,6 @@ Page 1 of 105
 |19090513|King's Lynn|UK|2|9:45 PM. A cigar-shaped object illuminated the terrain brightly in King's<br>Lynn. Looking up, he saw the airship-like object speed overhead, two men<br>visible in an undercarriage,and disappear in the distance within a few minutes.|
 |19090518|Caerphilly,Wales|UK|2|11:00 p.m. Mr. Lethbridge was walking along a road near the mountains when<br>he saw on the grass a large tubelike machine. Aboard were two men wearing<br>furs and talking excitedly in a language the witness could not understand. The<br>grass was found depressed at the site after the object had flown off.|
 
-
-
 |19090616|Donghoi|Annam|2|4:10 a.m. An elongated object following a west to east trajectory flew over the<br>town. It gave off a strong light and was seen by two fishermen to plunge into<br>the sea 6 km awayfrom the coast,after a steadyflight of about 9 min.|
 |---|---|---|---|---|
 |19091222|Worcester|MA|2|"Mysterious Airship" emitting a bright beam of light appeared moving SE to<br>NW, hovered over city, moved away. Seen again two hours later; hovered,<br>moved awayto south and turned east.|
@@ -65,7 +63,6 @@ Page 1 of 105
 |240100|Unknown City|OK|2|White oval-shaped object lit up ground, moved out of sight over horizon.<br>(NICAP UFO Evidence,1964,Hall)|
 |281100|Milton|ND|2|A UFO, round "like an inverted soup plate," sped overhead emitting rays of<br>light which illuminated the ground and startled cattle. (NICAP UFO Evidence,<br>1964,Hall)|
 |290612|Fermeneuve|CAN|2|11:00 p.m. Levis Brosseau, 20 was returning home when he saw a dark object<br>with a yellow light and his horse became very nervous. Within 6 m of the<br>object four or five dwarfish figures were runningback and forth.|
-
 
 |290700|Robsart|CAN|2|Five persons among them Einar Rostivold, saw a huge ball of light giving off<br>fiery colors, 25 km from Robsart. It landed slowly, vanished gradually after<br>illuminatingthe whole countryside for 30 min.|
 |---|---|---|---|---|
@@ -146,7 +143,6 @@ Page 1 of 105
 |571106|Merom|IN|2|||for burns|
 |571110|Madison|OH|2|||Close encounter with domed-top40' UFO|
 
-
 ||||||||Police watched two UFOs with flashing body lights, maneuver near coastline.|
 |---|---|---|---|---|---|---|---|
 |580407|Newport Beach|CA|2||||[UFOE,VII]Similar sightings for two nights in  El Toro and Santa Ana.|
@@ -196,7 +192,6 @@ Page 1 of 105
 |650201|Tallahassee|FL|2<br>C<br>5|BB|Saucer With Domed Top/ HummingSound / 32-40 Witnesses|
 |650404|Keesler AFB|MS|2<br>C<br>5|9345|40' Black Oval Object 500' Away|
 
-
 |650423|Rivesville|WV|2|BBU||Woman saw a 25 ft object land near her house shaped like a disc|
 |---|---|---|---|---|---|---|
 |650601|Knob Noster|MO|2|||Close encounter. Obj. 45' above theground|
@@ -220,7 +215,6 @@ Page 1 of 105
 |660225|Quipapa|Brazil|2|||Review,March 1971 .)|
 |660226|Farmington(5 miles E of)|IL|2|BBU||flyingoval object,the size of a car,came within 10 ft of  car|
 
-
 |660303|Oswego|NY|2|BBU|object flyslowlyto the S,hover,come within 50 ft,then flyoff to the SW|
 |---|---|---|---|---|---|
 |660311|Indio|CA|2||2:30 a.m. PST. Three glowing yellowish objects with legs were seen resting<br>on the ground in the California Desert. The brilliant luminosity concealed the<br>exact shape of the objects. "Antennas" (projections) extended and retracted<br>rapidly from the objects, their tips glowed green. One of the objects paced a<br>car for 3 hours between Indio, California, and Salome, Arizona. (NICAP<br>notes;NICAP report.)|
@@ -236,7 +230,6 @@ Page 1 of 105
 |660319|BigRapids|MI|2||the house.(Keyhoe & Lore,1969a, p. 46)|
 ||||||Dawn, EST. Police and others saw a round luminous yellow-white object with<br>projections on top. The UFO paced a car, swerving from side to side, its light|
 |660319|LaPorte|In|2||reflected from the hood of the car.(NICAP notes.)|
-
 
 |660319-20|Freeport|TX|2||1:25 a.m. CST. Witnesses saw a bright flash of blue light, then a hovering oval<br>UFO was sighted by crew members of the Coast Guard Cutter "Legare." EM<br>effects were experienced on local electric power systems, house lights blinked<br>off and on rapidly. The UFO was orange and had windows or ports with a<br>hazy appearance in the interior. After a while the object slowly rose about<br>1,000 feet, emitted a blue glow, then disappeared. Shortly afterwards, two<br>bright lights shot up from the ground and disappeared within seconds. An<br>extensive power failure occurred in Freeport about 2 hours earlier (11:10 p.m.)<br>(NICAP report)|
 |---|---|---|---|---|---|
@@ -289,7 +282,6 @@ Page 1 of 105
 ||||||7:55 p.m. EST. An elongated elliptical object with bright red light on each end<br>and blue lights along its perimeter was seen hovering off Route 16. [Compare|
 |660416|Sherborn|MA|2||to April 12,Brockton,Mass.,sighting.] (Fowler,1974, p. 337.)|
 
-
 |660417|Peabody|MA|2||7:30-7:45 p.m. EST. Fifteen minutes later 5 miles south of Danvers, a series of<br>sightings was reported by independent witnesses. An oval object with dome on<br>top, and red, green, blue, and white flashing body lights, was seen flying in<br>circular and zig-zag patterns. The object suddenly darted away at high speed<br>and disappeared. One UFO hovered over a school, then moved away rapidly<br>with upand down oscillatorymotion.(Fowler 1974, p. 338.)|
 |---|---|---|---|---|---|
 |660417|Wakefield|MA|2||8:30 p.m. EST. About 9 miles southwest of Peabody, witnesses reported an<br>oval object making a humming sound. It bobbed up and down rapidly and<br>emitted white, red, and blue light beams as it descended to low level above<br>LakeQuannapowitt.(Fowler 1974, p. 338.)|
@@ -303,7 +295,6 @@ Page 1 of 105
 ||||||12:15 a.m. A disc emitting bright white light from a dome on top and with<br>rotating red lights around the rim approached a car within about 40 feet, and<br>hovered. The frightened witnesses fled at high speed, and the UFO apparently<br>followed. The object was finally seen speeding away to the northeast. (Keyhoe|
 |660422|Alliance|OH|2||& Lore,1969a, p. 8;report byWalter N. Webb.)|
 
-
 |660422|Wenham|MA|2||9:30 p.m. EST.  Several witnesses at a college saw an orange circular object<br>approach to within 600 feet at about 100 feet altitude. The object made a right<br>angle turn and moved out of sight behind trees. (Fowler 1974, p. 340.) [Note:<br>There are two towns named Wenham,one north and one south of Boston.]|
 |---|---|---|---|---|---|
 |660423|Warren|OH|2||Time not reported.  A  round  white object approached and followed a car.<br>(NICAP notes.)|
@@ -316,8 +307,6 @@ Page 1 of 105
 |660501|Watertown|MA|2||10:00 p.m. EDT. Four witnesses saw an oval object with bright rotating red,<br>green, and white lights pass over the Watertown Arsenal. (Fowler 1974, p.<br>341)|
 |660504|Cardington|OH|2||Time not reported. About 10 people watched a saucer-shaped glowing object<br>hover above the trees for 30 minutes. Smaller lights, occasionally flashing,<br>darted to and from it. The object departed when an aircraft approached the<br>area(aircraft avoidance).(NICAP notes.)|
 
-
-
 |660506|Carnestown|FL|2|2:05 a.m. EDT. In Collier County, southwest Florida, vicinity of Naples, a<br>shaken motorist made a statement to Naples police about his car being<br>approached from behind by a "large white light" that came within about 100-<br>150 feet of his car, changing color to blue-green. He tried to flee, but the UFO<br>zoomed past him making a "whooshing" noise, and circled around to the left<br>and disappeared. (NICAP notes, police statement in Donald E. Keyhoe<br>Archives.)|
 |---|---|---|---|---|
 |660523|Gainesville|FL|2|University campus police saw a round glowing object with outer ring of red<br>lights, and a white flashing light in the center, hover above the athletic field,<br>then flyaway.(NICAP notes from newspaper story.)|
@@ -326,7 +315,6 @@ Page 1 of 105
 |660602|Massillon|OH|2|Day. A moving luminous cigar-shaped object stopped, then discharged three<br>smaller objects which rose, separated, and flew off in different directions. The<br>parent object then went straight upat terrific speed.(NICAP notes.)|
 |660608|Castlegar,British Columbia|CAN|2|11:00 p.m. LT. Three persons reported that their car was followed by an oval<br>object about 6 feet in diameter moving about 10 feet above the power lines on<br>a parallel path. The object was emitting a bluish glow, and two light beams<br>extended from it, one pointing upward and the other downward. No sound was<br>heard. (Flying Saucer Review, Vol. 12, No. 6, Nov.-Dec. 1966, p. iii; from the<br>Castlegar News.)|
 |660611|Westport|MA|2|3:45 a.m. EDT. A disc shaped like two plates one on top of the other, with a<br>dome on top, white, yellow, blue, and green flashing lights around the<br>circumference (body lights), buzzed over a car and hovered ahead over the<br>road.  (Fowler, 1974, p. 341; Boston Traveler, June 13, 1966, quoted in Flying<br>Saucer Review,Vol. 12,No. 5,Sept.-Oct. 1966, p. 30.)|
-
 
 |660613|Milan|MI|2|BBU|cops saw object on 3/17 and another on theground on 6/13|
 |---|---|---|---|---|---|
@@ -342,7 +330,6 @@ Page 1 of 105
 |660806|Harlingen|TX|2|BBU|dark objhover over house and a dwarf in shinyoveralls appears|
 |660818|Oil City|PA|2||Time not reported. A train crew saw a thin elongated (cigar-shaped) object<br>whose glow cast a green light over the area (environmental illumination). The<br>glow lasted for about 7 seconds, and then the object shot away and<br>disappeared.(NICAP notes.)|
 
-
 |660819|Sault Ste. Marie|MI|2||Time not reported. A disc like an inverted dinner plate, with red and green<br>body lights on top and bottom and flashing lights on the circumference,<br>hovered over the Algoma steel plant. The object abruptly took off to the north<br>at high speed, seen over a wide area. (NICAP notes; U.F.O. Investigator, Vol.<br>Ill,No. 9,Aug. -Sept. 1966, p. 4.)|
 |---|---|---|---|---|---|
 |660831|Makklya|Finland|2||8:20 p.m. LT. A woman was called by her two daughters to observe from a<br>balcony an object shaped like two plates, one inverted on top of the other<br>(disc), flying at an altitude of about 200 meters.  (Flying Saucer Review,<br>12(6), November-December 1966; from the He/s/ng/a Sanomet, Sept. 1,<br>1966.)|
@@ -356,7 +343,6 @@ Page 1 of 105
 ||||||8:45 p.m. EDT. A policeman watched as a bright yellow oval UFO<br>approached slowly at low altitude, then sped away when he shone a spotlight|
 |661023|Randolph Twp|NJ|2||on it(light reaction.).(NICAP notes,from newspaper story-)|
 |661026|Cold BayAFS|AK|2|11092|tower operator saw a white object approach runway|
-
 
 |661028|Lawrence|MD|2||1:00 a.m. EDT. A newspaper editor responding to phone calls saw a glowing<br>white, cigar-shaped object hovering at a 45-degree angle over water towers. A<br>closer witness saw bright white lights alongits side.(Fowler 1974, p. 342.)|
 |---|---|---|---|---|---|
@@ -376,7 +362,6 @@ Page 1 of 105
 |670105|Winsted|MN|2|BBU|75 ft object landed on road,man dressed in blue overalls exited craft|
 |670106|Harwich|MA|2||11:45 p.m. EST. A man and his daughter saw a thick, double-convex (lens-)<br>shaped disc with a dark upper surface, trapezoidal sections of fluorescent light<br>on the lower portion, and pulsating colored lights (body lights). The obiect<br>responded to house spotlights by blinking in the same sequence (light<br>reaction).(Air Force report form in Colorado Project files.)|
 
-
 |670110|Bruceville|IN|2|8:30 p.m. EST. A woman and her son, 16, were driving home when they saw<br>an elliptical dull gray object glowing a bluish color around the rim. It was<br>estimated to be 25 feet over the car, 30 feet in diameter and 8 feet thick. The<br>object hovered, moved slowly, then accelerated away. It displayed a disc<br>shape when it banked slightly, and it had several dim lights (body lights) on its<br>rim.(Ridge,1994, p. 19. from APRO Bulletin No. 15.)|
 |---|---|---|---|---|
 |670110|Bangor|ME|2|10:50 p.m. EST. An electronics technician heard an intermittent sound that<br>changed in pitch, then saw over the treetops two brilliant lights. Each light was<br>dome-shaped and had a ring at the outer circumference. (Narrative from<br>witness in Donald E. Keyhoe Archives files.)|
@@ -387,7 +372,6 @@ Page 1 of 105
 |670116|Warner|NH|2|5:00 p.m. EST. A motorist noticed a bright light seemingly pacing him. A long<br>cigar-shaped object with amber windows eventually came toward him on a<br>slow and steady course, and he heard a soft purring sound.   (New Hampshire<br>NICAP Subcommittee report,NICAP files.)|
 |670116|Warner|NH|2|5:15 p.m. A couple in the same area reported seeing a slow-moving gray<br>object with body lights. At 5:30 pm a woman and her daughter saw an object<br>that looked like a box kite without paper (presumably rectangular) with two<br>bright headlights on the front. The object was moving slowly, and hovering<br>soundlessly, but there was a purring sound when it started to move away<br>rapidly. All witnesses reported the object to be huge. (U.F.O Investigator, Vol.<br>Ill,No. 12,Mar.-Apr.,1967, p. 5.)|
 |670117|Freetown|IN|2|Francis Bedel, Jr., (23) of Portland, Indiana, was driving on State Highway<br>135, a two-lane blacktop road, north of Freetown, he later reported to State<br>Police, when a brilliant glowing white light darted into his field of vision.<br>(NICAP files)|
-
 
 |670117|Freetown|IN|2|On the same stretch of highway on the same night, Mr. & Mrs. Phil Patton of<br>Freetown, reported to State Police that a brightly lighted disc-shaped craft,<br>about 30 feet in diameter,came down alongside their car.(NICAP files)|
 |---|---|---|---|---|
@@ -400,7 +384,6 @@ Page 1 of 105
 |670124|Westport|CN|2|6:00 a.m. EST. A driver for a news service saw an elliptical object with many<br>colored lights or ports on the underside, some red, some green. The object<br>hovered over a house for 15 minutes, then flew away. (Westport News,<br>1/26/67,copyin NICAP files.)|
 |670203|Lindsborg|KS|2|7:40 p.m. CST (8:40 p.m. EST). Five people watched a disc or ellipse that first<br>flew like an airplane, but then moved with irregular, jerky, up and down<br>motions, and sometimes with hesitating forward motion. The object hovered<br>over the highway for 15-20 seconds, then sped from sight in 15 seconds.<br>Witnesses could see military bombing practice in the distance at the same<br>time.(NICAP report form.)|
 
-
 |670203|Hamilton,Ontario|CAN|2|8:30 p.m. EST. A man saw an object estimated to be 30 feet in diameter and<br>15 feet thick with a row of white lights and a tangerine-colored light on the<br>bottom (body lights). The object zipped back and forth at terrific speed.<br>Observations were made from various points coordinated by two-way radios.<br>(Hamilton Spectator,2/4/67,copyin NICAP files.)|
 |---|---|---|---|---|
 |670204|Gary|IN|2|7:00 p.m. CST. A woman saw two large, square amber lights with a green<br>light between them from her home. The lights approached silently and hovered<br>an estimated 30 feet above the ground about 100 feet away from her. (Letter<br>from witness,2/5/67,Donald E. Keyhoe Archives files.)|
@@ -411,7 +394,6 @@ Page 1 of 105
 |670205|Barkhamsted|CT|2|8:00 p.m. EST. Two couples in a car at the Barkhamsted Reservoir saw a dark<br>sphere with randomly blinking red, green and white lights (body lights) around<br>the edge. The object approached the witnesses, then hovered over the<br>reservoir. (NICAP report form and report from Ted Thorben, NICAP<br>investigator,10/20/67.)|
 |670206|Deming|NM|2|Noon MST. A woman saw two green cigar-shaped objects with a row of<br>windows. Two small "propellers" were on top of each end. One object hovered<br>over the highway, then paced the car and was joined by the second object that<br>rose up from the ground. (Lubbock Avalanche-Journal, Texas, 8/10/67;<br>NICAP report form.)|
 |670206-07|St. Louis|MO|2|Midnight CST (1:00 a.m. EST). A couple was approached by an oval object<br>that hovered just above the ground displaying red, blue, green, and white<br>flashing lights. The object then flew away. (St. Louis Post Dispatch, 2/7/67,<br>copyin NICAP files.)|
-
 
 ||||||12:20 a.m. EST. A former Navy pilot and airline navigator saw a brilliant|
 |---|---|---|---|---|---|
@@ -428,8 +410,6 @@ Page 1 of 105
 |670210|Sandusky|OH|2|**NC**|Saucer hovers over AEC facilitywith blue beam|
 |670211|Greenwich|CT|2||Night. An engineer and his wife saw a cylinder with a string of red and white<br>lights (body lights). A steady light beam was emitted from the bottom. The<br>object descended rapidly, then rose again. (Westport News, Conn., 2/16/67,<br>copyin NICAP files.)|
 
-
-
 |670212|Wharton|TX|2|Evening. Many people, including an airport manager, saw a bell-shaped object<br>with bright light in the dome and revolving red, green, blue, and amber lights<br>at the bottom edge (body lights). The object flew over the witness's car just<br>above phone wires along the road, appearing big enough to cover the highway.<br>It was later seen at tree-top level, where it hovered, banked, and took off.<br>(Hall,2001, p. 160;Houston Chronicle,Texas,2/15/67.)|
 |---|---|---|---|---|
 |670212|Barrow|AK|2|Night. A man saw a basically red object that also emitted some bright green<br>light. The object maneuvered and reportedly landed on ice for up to 20<br>minutes. It also hovered over a theater. A power failure occurred about the<br>same time.(Fairbanks News-Miner,Alaska,2/14/67,copyin NICAP files.)|
@@ -440,7 +420,6 @@ Page 1 of 105
 |670213|Woodland|CA|2|8:30 p.m. PST. An ex-Air Force man with pilot training saw a bright light for<br>25 minutes which maneuvered and seemed to pace his car. (NICAP report<br>form,Los Angeles NICAP Subcommittee report,NICAP files.)|
 |670214|Bellingham|WA|2|6:30 p.m. PST (8:30 p.m.). A woman saw a cigar-shaped object with rotating<br>red, green, orange, and white lights (body lights). The object both hovered and<br>darted around in various directions. The witness could see its reflection in the<br>lake.(NICAP report form.)|
 |670214|Suncrest|WV|2|6:45 p.m. EST. Two women and other family members saw a silvery disc,<br>with porthole-like openings visible around the perimeter. Rays of light (light<br>beams) occasionally were emitted from these openings in a variety of colors.<br>The object hovered, then moved off making a sound like a strong wind.<br>(Morgantown Dominion News, West Virginia, 2/15/67, copy in NICAP files;<br>undated Kalapaca investigation report in NICAP files.)|
-
 
 |670214|Lee's Summit|MO|2||7:50-8:30 p.m. CST. Two women saw a house-sized oval object with red,<br>green, and blue blinking lights (body lights). The object hovered at about 40-<br>50 feet altitude. Later it maneuvered around a U.S. Air Force plane that was<br>searching for it, directed by one of the women via telephone. According to the<br>newspaper report, the pilot was unable to see the object. (Kansas City Star,<br>2/16/67,copyin NICAP files.)|
 |---|---|---|---|---|---|
@@ -456,7 +435,6 @@ Page 1 of 105
 |670217|Dorchester|MA|2||6:55 p.m. EST. A witness saw a cymbal-shaped object (disc) with a dome on<br>top and 4-5 purplish lights around its perimeter (body lights). The object<br>hovered at treetop height over a housing project for the elderly, then moved<br>away. It made a whirring/beeping sound, which two other people also heard.<br>(Fowler,1974, p. 344.)|
 |670217|Andover|MA|2||About 6:55 p.m. An airline salesman driving on route 93 slowed his car as he<br>saw an object hovering silently just over the road. Uncomfortably, he drove<br>underneath it and saw other people in cars looking at it. (Massachusetts<br>NICAP Subcommittee Report, NICAP files; Project Blue Book files, National<br>Archives; U.F.O. Investigator, Vol.. Ill, No. 12, March-April 1967, p. 6;<br>Fowler,1974, p. 344.)|
 
-
 |670217|Lawrence|MA|2||7:45 p.m. An electrical engineer and his wife going south on Route 93 saw a<br>loose cluster of 8-9 red, green, and white lights apparently on an object at low<br>altitude and moving very slowly. A bright white light was at the bottom of the<br>cluster (body lights). The object, going NE, passed over the road. (U.F.O.<br>Investigator,Vol. Ill,No. 12,March-April 1967, p. 6).|
 |---|---|---|---|---|---|
 |670217|Palmer|MA|2||8:15 p.m. EST. Three yellow-reddish-orange globes of light moving with a<br>smooth gliding motion were seen within 50 feet of a power line. The objects<br>sometimes bounced up and down, and they moved away as a car approached.<br>(Haines,1994, p. 114;from Story,1980, p. 202.)|
@@ -468,7 +446,6 @@ Page 1 of 105
 |670221|Hungerford|TX|2||9:55 a.m. CST. A rancher saw a glowing disc at low altitude. The object was<br>viewed for 10 minutes, until it shot straight up making an impossible L-shaped<br>maneuver. (Houston Tribune, 2/23/67, copy in NICAP files and in Donald E.<br>Keyhoe Archives files.)|
 ||||||12:45 p.m. EST (11:45 a.m. CST). A man along with his mother saw a<br>metallic-appearing object that hovered, circled (maneuvered), then accelerated|
 |670221|Parkville|MD|2||and flew awayrapidly.(Letter dated 3/25/67 in NICAP files.)|
-
 
 |670221|Winfield|KS|2|8:35-9:00 p.m. CST. Two people saw a brilliant white cylinder that moved up<br>and down, and back and forth, with a "quivering" motion. The object flew off,<br>returned, hovered again, changed color to glowing red and departed. It then<br>returned, hovered again for 3 minutes, and finally sped away. (Winfield Daily<br>Courier 2/23/67, copy in NICAP files.) [Note: There is a Titan II ICBM<br>Missile site located near Winfield.]|
 |---|---|---|---|---|
@@ -484,7 +461,6 @@ Page 1 of 105
 |||||Night. Twelve people, including six deputy sheriffs, observed an unexplained<br>object for several minutes. They provided two descriptions: (1) a reddish-<br>orange object, and (2) a cluster of lights with bright center, reddish edges, and|
 |670228|Grand Haven|MI|2|oval shape.(Ann Arbor News,Michigan,3/1/67,copyin NICAP files.).|
 
-
 |||||Night. A teacher saw a dome-shaped object with orange body lights on the|
 |---|---|---|---|---|
 |670300|New Cuyama|CA|2|ground (landed), which then rose, hovered, and departed. The witness claimed<br>to be silenced by the U.S. Air Force. (Los Angeles NICAP Affiliate report,<br>NICAP files.)|
@@ -499,7 +475,6 @@ Page 1 of 105
 |670303|Plantation|FL|2|9:00 p.m. EST. Seven high school students saw two glowing pyramids<br>(truncated cones?), followed by an orange flash. The objects landed in the<br>middle of a road, then rose and disappeared. Other sightings were reported in<br>the area. (Pompano Beach Sun-Sentinel, Florida, 3/7/67, copy in NICAP<br>files.)|
 |||||10:20 p.m. CST. A couple saw a large oblong object with 4-6 large square<br>luminous windows in a row along the side. (Lewistown newspaper, copy in|
 |670303|Lewiston|IL|2|NiCAP files;Air Force report,Project Blue Book files,National Archives.)|
-
 
 |670304|Vicco|KY|2|2:30 a.m. EST. Two witnesses saw a half-egg-shell (dome-) shaped object; its<br>color varied from brown-red to dull orange to bright white. The object hovered<br>and maneuvered at low level, as smaller objects emerged from its underside.<br>The sightinglasted more than 35 minutes.(NICAP report form.)|
 |---|---|---|---|---|
@@ -528,7 +503,6 @@ Page 1 of 105
 |670312|Paragould|AR|2||Early morning CST. Four witnesses saw a disc with bright white light beams<br>that swept the ground. Red lights like roman candles shot out from all sides.<br>The object floated low, and hovered. Witnesses felt vibrations and heard a<br>sound like an alternating frequency beep. (Arkansas Gazette, 3/14/67, copy in<br>NICAP files.)|
 |670312|Rochester|MN|2|BBU|car-sized inverted mushroom-shaped object hovering30 ft aboveground|
 
-
 |670312|Vernal and Roosevelt bt.|UT|2|8:15 p.m.MST. A couple saw the ground illuminated in front of their car.<br>Looking for the source of the light, they saw a large object an estimated 150<br>feet above the ground shoot by. The object was shaped like a tapered boxcar<br>and flame was comingout the rear.(Salisbury,1974, pp. 46-48.)|
 |---|---|---|---|---|
 |||||10:30 p.m. EST. A man saw a gun-metal-gray object shaped like a child's<br>musical top, with lights around the circumference. Vapor trails emerged from<br>points along the outer edge of the object. It hovered silently near the ground,<br>then rose silently. Signs of life reportedly were seen inside. (Glens Falls|
@@ -545,7 +519,6 @@ Page 1 of 105
 |||||10:30 p.m. EST. A couple saw an oval with a body light changing color from<br>red to blue. The object seemed to follow their car before flying away over the|
 |670317|Evansville|VT|2|horizon after 15 minutes.(White letter,4/8/67,NICAP files.)|
 
-
 |670318|Stow|MA|2||7:50 p.m. EST. Three witnesses saw a domed oval object surrounded with a<br>ring of vapor. When the object was stationary (hovering), it glowed violet but<br>when moving, it turned to reddish orange (color change/motion correlation). It<br>moved with a dancingmotion.(Fowler,1974, p. 346.)|
 |---|---|---|---|---|---|
 |670318|Champaign|IL|2||7:30 p.m. CST (8:30 p.m. EST). Three people saw an oval or bowl-like object<br>with a dome on too and a series of red lights around the circumference (body<br>lights) that flashed in a pattern. There was a bright white spotlight on the<br>bottom near the front. The object hovered over a field before disappearing,<br>possiblylanding.(Mundayreport,Urbana,9/6/67,NICAP files.)|
@@ -561,7 +534,6 @@ Page 1 of 105
 |670329|Newulm|MN|2||7:45 p.m. CST (8:45 p.m. EST). A disc with windows hovered, then<br>accelerated away. (Air Force report in Project Blue Book files, National<br>Archives.)|
 |670330|Burghfield,Berkshire|UK|2||7:30 p.m. GMT.  Five people saw a carrot-shaped (cone-shaped) object about<br>twice the size of an airliner. It moved sideways at first, then climbed and<br>accelerated away. (Reading Evening Post, England, 3/31/67, copy in NICAP<br>files.)|
 
-
 |670331|Wellington|TX|2|10:30 p.m. CST. A witness reported seeing a cylindrical object about 100 feet<br>long that was hovering just off the ground and emitting a motor-like sound.<br>Other sounds also were heard, including a voice requesting that he undergo a<br>physical examination. When the witness refused to do so, the craft took off.<br>(Washington Star, D.C. (United Press International), 4/2/67; Flying Saucer<br>Review, July-Aug. 1967, p. 31; Air Force report in Project Blue Book files,<br>National Archives.)|
 |---|---|---|---|---|
 |670400|Moberly|MO|2|Evening. A couple saw an object with a short cylindrical body, dome-shaped<br>top, and flat bottom (turret shape). Eventually it sped up and crossed the road<br>in front of the car. (MoberLy Monitor-Indexand Evening Democrat, 7/14/67,<br>copyin NICAP files.)|
@@ -574,7 +546,6 @@ Page 1 of 105
 |670405|Belleville|KS|2|8:30 p.m. CST (9:30 p.m. EST). A manager of the Chamber of Commerce, his<br>wife and grandson saw a disc with a peaked top surmounted by a green light.<br>Its body was yellowish (like house lights) with red sections. The object flew<br>over their car at an estimated 3,000 feet altitude. (Belleville Telescope, 4/6/67,<br>NICAP files.)|
 |670406|North Salinas|CA|2|8:45 p.m. PST; 9:45 p.m. MST). A couple watched a fly-by of a  red disc with<br>windows at low altitude.((NICAP report form.)|
 
-
 |670406|Los Angeles|CA|2|10:05 p.m. PST (11:05 p.m. MST). Two peoplen saw a fat, solid-gray cigar<br>(ellipse) with a blinking red light for about 4 minutes. ^ The object flew tilted,<br>and two smaller objects came from the path of the first (satellite objects). The<br>objects were viewed through binoculars.(NICAP report form.)|
 |---|---|---|---|---|
 |670408|Millersburg|PA|2|Afternoon. Three women and three children saw an elongated object, split in<br>the middle, possibly saucer-shaped, that was hovering near a telephone tower<br>on a mountain. It then shot straight up and disappeared. (Harrisburg Patriot-<br>News,Pa.,4/9/67,copyin NICAP files)|
@@ -586,7 +557,6 @@ Page 1 of 105
 |670412|Hackettstown|NJ|2|Night. Five people, including a policeman, watched a revolving object with a<br>red middle, green lights on both ends, and white lights on the bottom (body<br>lights) for 1.25 hours. The object left a white trail, and it started and stopped<br>many times, becoming all white when not moving (color/motion correlation).<br>(NICAP report form.)|
 |670412|Toronto,Ontario|CAN|2|8:15 p.m. EST. An adult leader and :! 18 Girl Guides saw four lens-shaped<br>discs with flashing lights on the rims (body lights). The objects circled the<br>witnesses, and two shot away when an airplane Jet approached (aircraft<br>avoidance).(HenryMcKayreport,4/17/67,in NICAP files.)|
 |670412|North Granby|CT|2|8:30 p.m. EST. A woman and  her two "< children, ages 11 and 8, saw a<br>glowing, red-orange bowl-shaped object that was emitting very bright light<br>("painful to stare at"). The object made rapid motions and hovered. A rod<br>extended from  it for about 5 minutes.   Finally it shot  ;-away to the<br>northwest.(NICAP report form.)|
-
 
 |670412|Coastal Keys Highway|CA|2||8:30 p,m. EST. Six members of a team while doing underwater film work for<br>ABC News saw five bright white lights in formation, “pulsating bright-dim on<br>a 1/2-second cycle and maneuvering around each other as they passed at about<br>200 feet altitude.(Letter to Herb Roth,5/5/67,in NICAP files.)|
 |---|---|---|---|---|---|
@@ -606,7 +576,6 @@ Page 1 of 105
 ||||||4:00 p.m. EST. A woman saw a shiny disc with a dome and hazy underside.<br>The object hovered, and tilted as a small aircraft passed beneath it. The plane<br>reversed course possibly to look at the UFO. (Florida NICAP Subcommittee|
 |670421|Cocoa Beach|FL|2||report,NICAP report form,in NICAP files.)|
 
-
 |670421|Phillipston|MA|2||8:00 p.m. EST. Three witnesses plus another separate individual reported a<br>dark object with 2-3 bright red body lights that hovered and descended behind<br>trees. Aircraft seemed to have been chasingit.(Fowler,1974, p. 348.).|
 |---|---|---|---|---|---|
 |670421|Tucson|AZ|2||9:55 p.m. MST. A yellow, dome-shaoed object with a flat bottom<br>(hemisphere) and with a shaft of light (light beam) pointed upward, descended<br>,tippingand swaying.(APRO Bulletin,May- June 1967, p. 7.)|
@@ -621,7 +590,6 @@ Page 1 of 105
 |670428|Toronto,Ontario|CAN|2||9:00 p.m. EDT. A real estate agent and occupants of three other cars saw a<br>shiny, metallic-appearing flattened sphere ^ an estimated 20 feet in diameter<br>and 15 feet tall, with a band of alternate non- ; blinking red and green body<br>lights around the middle. (NICAP report 1 form; U.F.O. Investigator, May-<br>June 1967, p. 3.)|
 |670430|Orange|MA|2||Evening. Many witnesses reported five objects with three green lights in a row<br>and two red lights (body lights) underneath. (The Worcester Evening Gazette,<br>Mass., -5/2/67, copy in NICAP files.) [See previous case re: dropped "fire<br>ball."]|
 
-
 |670500|Samoset|FL|2|9:00 p.m. EDT. A couple saw a cigar-shaped object that resembled a plane<br>about to land. It appeared to have lights inside and a red light on top (body<br>lights), an estimated 4-5 feet from the body of the craft. (NICAP report form,<br>copyin Donald E. Keyhoe Archives files.)|
 |---|---|---|---|---|
 |670506|St. George|UT|2|1:43 a.m. MDT. A motorist on U.S. 91 heard a loud hum, stoooed the car, and<br>saw a 40-foot diameter, amber-colored, circular object with domed top<br>hovering 20-30 feet overhead. (Salt Lake City Tribune, 5/7/67, copy in NiCAP<br>files; L/.F.O. Investigator, Vol. IV, No. 1, May-June 1967, p. 6; APRO<br>Bulletin,May-June 1967, p. 6(case misdated as May13.)|
@@ -633,7 +601,6 @@ Page 1 of 105
 |670512|Neola|UT|2|8:00 p.m. MDT (2:00 a.m. GMT, May 13). Two men saw a silver ellipse or<br>disc, 45 feet long and 15 feet thick (3:1 length to width ratio), ; with a distinct<br>outline, that approached, slowed, descended level with a road, tilted and went<br>over a hill.(Salisbury,1974,Appendix B,Table 1,Case 48.)|
 |670513|Vermillion|SD|2|8:00 p.m. CDT. A University of South Dakota faculty member and five others<br>saw a lens-shaped object (disc) that passed under clouds, turned over, and<br>changed direction(maneuvered).(Witness report,7/18/67,in NICAP files.)|
 |670516|Half Moon Bay|CA|2|1:30 a.m. PDT. A family saw a triangular object with a row of red lights and a<br>white light on one end (body lights). The object hovered over the ground near<br>a pond, made a roaring sound, then took off soaring over the house. (Redwood<br>CityTimes,Calif.,5/16/67,copyin NICAP files.)|
-
 
 |670517|Kamyshin|Russia|2|10:00 p.m. LT. Major Y.B. Popov, of Novosibirsk, together with Junior<br>Lieutenant A.S. Nikitenko and several local residents saw a cascade of lights<br>rushing across the night sky from the northeast in even rows. It was observed<br>for two or three minutes. It passed almost over-head and took off into space.<br>(Ref. 3)|
 |---|---|---|---|---|
@@ -648,7 +615,6 @@ Page 1 of 105
 |||||5:00 p.m. MDT. A school-bus driver saw a circular, dull aluminum object that<br>had a superstructure with eight circular marks or portholes around its<br>midsection. Above that was a glass-like dome. The object paced the bus for 2<br>miles. (Clausen report, NICAP files; U.F.O Investigator, school bus Vol. IV,|
 |670601|Shaunavon,Saskatchenwan|CAN|2|No. 1,May-June, p. 3.)|
 
-
 |670605|Uncasville|CT|2|9:20 p.m. EDT. A man saw three lights in triangular formation that hovered<br>over a power station, emitted a brilliant blue flash, and moved away. Two of<br>the lights were red and pulsating, and the third was a steady white. They were<br>viewed through binoculars.(NICAP report form.)|
 |---|---|---|---|---|
 |670605|Vancouver Island,BC|CAN|2|10:30 p.m. PDT. Five neighbors saw a large saucer-shaped, orange-yellow<br>object with distinct"* edges. The object flew into view, hovered for 2 minutes,<br>tilted on edge,and took off at high speed.(Letter dated 6/9/67,NICAP files.)|
@@ -660,7 +626,6 @@ Page 1 of 105
 |670621|Kenmare|ND|2|10:45 p.m. CDT. Three boys and a policeman saw a hovering oblong object<br>that had a row of lighted windows or ports. They viewed it through binoculars<br>for about one minute. (North Dakota NICAP Subcommittee report, NICAP<br>files.)|
 |670624|Trenton|ME|2|10:00 a.m. EDT. Two people saw a silver-gray, hat-shaped object hovering<br>over the ocean about 500 feet from the shore. The object emitted vapor at its<br>base. Finally it ascended into a fog bank, descended again farther away<br>(maneuvered),then moved out of sight.(Fowler,1974, p. 349.)|
 |670624|Paso de los Libres|Argentina|2|At 10:00 pm in Paso de los Libres, policemen saw 8-10 bright lights that flew<br>in formation over a military post at an estimated 15,000 feet altitude. (La Voz<br>Del Interior 6/26/67,NICAP files.)|
-
 
 |670625|Wilmington|DE|2||9:30 p.m. A man saw a lens-shaped, metallic-appearing object (disc) with a<br>"deck" and a "pole" (protrusion) at the rear. The object passed over the house,<br>turned about a half mile away, and came back over the house again before<br>disappearing.(Phone call from witness,7/20/67,NICAP files.)|
 |---|---|---|---|---|---|
@@ -675,7 +640,6 @@ Page 1 of 105
 ||||||9:47 p.m. EDT. Three witnesses saw a solid disc with a thick rim and<br>windows. Light was coming out of the windows. The object revolved and|
 |670712|Irving|NJ|2||disappeared behind trees after 2-3 minutes.(NICAP report form.)|
 
-
 |670712|Bristol|VT|2|Bt. 10:00-11:00 p.m. EDT. Several witnesses saw a bright object with two sets<br>of lights, some of them green (body lights). The object landed in a pasture<br>about 500 feet from the witnesses. (Burlington Free Press, Vt., 7/14/67, copy<br>in NICAP files.)|
 |---|---|---|---|---|
 |670712|Orion|MI|2|Nr. midnight. A family saw two large orange; spheres that hovered over their<br>driveway. One ball disappeared inside the other t (objects merged), which then<br>ascended and disappeared. (Pontiac Press, Mich., 7/14/67, copy in NICAP<br>files.)|
@@ -688,7 +652,6 @@ Page 1 of 105
 |670716|Lovelock|NV|2|Time not reported. Three miners reported a honeycomb-shaped object with<br>windows and with glowing lights inside. First seen on the ground (landed), the<br>object then ascended vertically. No marks were found on the ground. (Reno<br>EveningGazette,Nev.,7/20/67,copyin NICAP files.)|
 |670717|Belfast|Ireland|2|Evening. Two silver-suited humanoids emerged from a craft and entered the<br>woods. They returned and drifted back into the craft. (Flying Saucer Review,<br>Nov.-Dec. 1967, p. 31.|
 |670717|Sukhumi(Agudzeri)|Russia|2|11:00 p.m. L.V.  Antonova, an editor with the publishing house "Thought",<br>and T.I. Dantseva, fellow of the Kurchatov scientific institute, observed a<br>strange object along with four other people. The weather was clear at the time.<br>The object looked like a flat disk with shining edge, flying at an altitude of<br>some 350 feet at the speed of apropeller aircraft.(Ref. 3)|
-
 
 ||||||2:47 p.m. Student Y. Divak and a friend were fishing when they saw the|
 |---|---|---|---|---|---|
@@ -704,7 +667,6 @@ Page 1 of 105
 |670727|Farmville|NC|2||12:30 a.m. EDT.  Two witnesses saw an orange-yellow, "tri-level" object with<br>lights coming from the upper area, apparently from within. The object<br>appeared to be spinning. (Greenville Reflector, N.C., 7/28/67, copy in NICAP<br>files.)|
 |670727|Newton|NH|2||1:00 a.m. EDT. Three people, including an electronics technician and former<br>Air Force radar operator, and a laboratory technician and former Navy radar<br>operator, saw an orange-red starlike light that began to move. (Fowler report,<br>8/14/67, NICAP files; NICAP report forms; U.F.O. Investigator, Vol. IV, No.<br>2,Oct. 1967, p. 3;Fowler,1974, pp. 152-55,349.)|
 
-
 |670728|Gilroy|CA|2|9:30 p.m. PDT. A state forestry employee at a fire lookout tower saw an oval<br>blue-white light coming toward him at low altitude, a dark band visible around<br>the middle (see July 4, Corning, Calif.). A bright white light also was visible<br>on the top (body lights). The object alternately hovered and moved around,<br>circling the fire tower. At one point it emitted a blue-white light beam which<br>illuminated the ground. As the object circled the tower, the citizen's band radio<br>emitted a variable pitch whining noise (EM effects), interfering with any effort<br>to communicate. (NICAP report form; U.F.O, Investigator, Vol. IV, No. 2,<br>October1967, p. 3;Gillmor,1969,case 28.)|
 |---|---|---|---|---|
 |670729|Arnold|CA|2|1:00 a.m. PDT. Two witnesses saw an orange light "like a ball of fire" that<br>approached from the horizon. It stopped (hovered), changed color to  white,<br>ascended slowly, changed direction (maneuvered), and continued ascending.<br>After the color change, it moved in a "pulsating fashion as though leaping<br>through space."(NICAP report form.)|
@@ -715,7 +677,6 @@ Page 1 of 105
 |670804|Stoke-On-Trent, Kidsgrove,<br>Staffordshire|UK|2|11:00 p.m. LT (7:00 p.m. EDT). Four witnesses saw a bright metallic-<br>appearing disc with bright red dome moving from northeast to the south.<br>Visible around the perimeter of the underside were 15-20 bright red rotating<br>lights.|
 |670804|Syracuse|NY|2|9:20 p.m. EDT. Four people saw a bell-shaped object with a horizontal row of<br>red lights around the top, a series of white lights near the middle, and white-<br>green light coming from the bottom (body lights). (Lorczak letter, NICAP<br>files.)|
 |670805|Eglin AFB|FL|2|6:40 p.m. CDT.  A man saw three whitish oval objects approach Eglin at high<br>speed in a V-formation. They stopped abruptly, hovered over the base at the<br>radar station, then accelerated out over the Gulf of Mexico. The departure<br>course appeared to follow the path of a radio navigation beam. (Hunkins letter,<br>NICAP files.)|
-
 
 |670806|WyomingFlats|PA|2|3:30 p.m. EDT. Six witnesses saw a shiny metal-like, saucer-shaped object<br>about 3  feet in diameter descend from above high tension lines with a buzzing<br>sound. The object gave off a red glow as it descended, landed, then shot back<br>up and away to the east.  (Unidentified clipping and Bufalino report, 8/9/67,<br>NICAP files.)|
 |---|---|---|---|---|
@@ -741,7 +702,6 @@ Page 1 of 105
 |670831|Lewisberry|PA|2|8:35 p.m. EDT. A woman, her sister, and her children saw a dark gray, disc-<br>shaped object with a row of white lights on the bottom (body lights).<br>Harrisburg airport control tower had reported an odd cloud the same day.<br>(Pennsylvania NICAP Subcommittee report,10/4/67,NICAP files.)|
 |670900|Drumheller,Alberta|CAN|2|Time not reported. A couple saw an object like two saucers rim to rim (disc)<br>that swooped down toward their car so that the witnesses expected a collision.<br>Then it moved up into the sky and flew away. (Ca/gary Albertan, 10/18/67,<br>NICAP files.)|
 
-
 |670902|Bentilee, Stoke-On-Trent,<br>Staffordshire|UK|2|9:15 p.m. LT (5:15 p.m. EDT). Several witnesses watched an orange disc with<br>bright red glowing dome as it flew low overhead and apparently landed in a<br>field about 400 yards away. No sound was heard, but one witness felt "wind"<br>as it passed overhead. A complex case with many facets. (Stanway and Pace,<br>1968, pp. 11,13,40-43;witness interview transcripts 46i-46xii.)|
 |---|---|---|---|---|
 |670906|Meier,Stoke-On-Trent,Staffordshire|UK|2|9:50 p.m. LT. Several witnesses saw a vertically oriented "sausage-shaped<br>cloud" in the eastern sky, behind which a light flashed for about 20 seconds at<br>irregular intervals.(Stanwayand Pace,1968, pp. 14-15.)|
@@ -753,7 +713,6 @@ Page 1 of 105
 |670914|Washington|DC|2|2:20 a.m. EDT. A woman saw a bright, orange-yellow sphere that hovered and<br>then sped away. The object was many times brighter than the moon and was<br>seen for 10 minutes.(NICAP report form.)|
 |670918|Cannock,Staffordshire|UK|2|9:00 p.m. LT (5:00 p.m. EDT). A family had several sightings of red lights<br>like glowing coals beginning about 8:30 pm. At 9:00 pm, two red lights glided<br>in front of a full moon, disappearing behind nearby rooftops. (Stanway and<br>Pace,1968, p. 15.)|
 |670918|Sault Ste. Marie|MI|2|6:00 p.m. CDT (7:00 p.m. EDT). A woman saw a flat, round (disc-shaped),<br>dark-colored object with a band of light around its circumference. The object<br>landed in a field, ascended, then moved out of sight. No traces of the landing<br>were found in the field. (Evening News, Sault. Ste. Marie, 9/20/67, copy in<br>NICAP files.)|
-
 
 |||||7:40 p.m. A witness named A. Serdyukov, who was traveling with a group of|
 |---|---|---|---|---|
@@ -769,7 +728,6 @@ Page 1 of 105
 |671011|Unitah Basin|UT|2|8:30-9:00 p.m. MDT. Many people, singly and in groups, independently<br>reported seeing a brilliant reddish-orange object moving south to north. It was<br>described as a large, flat-bottomed dome (hemisphere) with pulsating red,<br>green and yellow lights (body lights). Its light illuminated the ground as bright<br>as day.(Salisbury,1974, p. 55-61.)|
 |671012|Dubuque|IA|2|6:30 p.m.CDT. Seven children saw a silver, egg-shaped object with legs that<br>appeared to be preparing to land in the yard where the children were.<br>Reportedly a similar object was seen several hours later over a nearby town.<br>(Stars 6t Stripes,10/15/67,NICAP files.)|
 
-
 |671013|Elnora and Mirror,Alberta bt.|CAN|2||1:50 a.m. A locomotive engineer reported that his freight train was paced by<br>an unidentified object for 30 miles. The object once came within 100 yards.<br>was seen to be flat on the bottom with a dark dome-like structure on top<br>(domed disc). It was estimated to be 40-50 feet wide and 15-18 feet tall.<br>Possible EM effect noted on radio.(Keyhoe and Lore,1969a, pp. 10-11.)|
 |---|---|---|---|---|---|
 |671014|Ouray|UT|2||7:45 p.m. MDT. Two men in a car saw a sharp-edged, bright orange object<br>shaped like a "haystack on fire" (hemisphere), flat on the bottom, that rose<br>from on or near the ground emitting blinding light as their car approached.<br>(Salisbury,1974, pp. 53-55.)|
@@ -783,7 +741,6 @@ Page 1 of 105
 |671022|Winnipeg,Manitoba|CAN|2||Evening, CDT. Two real ! estate salesmen saw three brilliant, 2-3 foot<br>diameter, pulsating red lights floating over a field, apparently body lights on a<br>larger craft. A car stopped with six people who also saw the lights.<br>(Bondarchuk,1979, p. 47-50.)|
 ||||||7:45-8:00 p.m. CDT. Two witnesses saw three lights that were about 4 feet in<br>diameter. The two outer lights were orange/amber and blinked or flickered.<br>The center light was a bright red inverted teardrop shape that moved up and|
 |671022|Humboldt,Saskatchewan|CAN|2||down at regular 2-3 second intervals.(Clausen report,NICAP files.)|
-
 
 |671022|Milledgeville|GA|2|Night. Two groups of policemen about a half-mile apart, while in radio<br>communication, saw a glowing orange-yellow, cylindrical object rise from<br>near the ground about one-quarter of a mile away from one of the groups.<br>(McDonald letter,12/1/68,Donald E. Keyhoe Archives files.)|
 |---|---|---|---|---|
@@ -799,7 +756,6 @@ Page 1 of 105
 |671030|Holland|MI|2|4:00 a.m. EST. A policeman saw a bright orange half-moon (hemisphere)<br>shaped object that was three times the size of the moon. The object hovered,<br>but moved off when the witness approached, disappearing behind trees. It<br>reappeared briefly and then moved out of sight. (Holland Sentinel, 10/30/67,<br>copyin NICAP files.)|
 |||||10:35 p.m. LT. A witness saw through a window a glowing orange-red, cigar-<br>shaped object hovering low in the sky, a bluish-green area visible on its|
 |671031|Stoke-On-Trent,Werrington|UK|2|underside. It was a clear,starrynight.(Stanwayand Pace,1968, p. 18.)|
-
 
 |671103|Verner,Ontario|CAN|2|10:45 p.m. EST. While driving, a couple and their children saw an oval light<br>that moved alongside the highway, crossed over it, crossed back and went out<br>of sight.(NICAP report form.)|
 |---|---|---|---|---|
@@ -829,7 +785,6 @@ Page 1 of 105
 |671222|Millersburg|OH|2|Time not reported. A silvery disc with multicolored body lights revolving<br>around its perimeter buzzed a car. (UFO Fact & Comment, Goodyear UFO<br>Society,Akron,OH,Jan. 9,1968.)|
 |680000|Canon AFB|NM|2|1:00 a.m. to 2:00 a.m. On one particular night glowing objects were spotted<br>beyond the fence line of the base and in the distant perimeter. The staff at the<br>Air Force Base pretty much ignored these lights on the first night, wondering<br>if it was just someone playing around, or not thinking a whole lot about it.<br>(Brian Vike,HBCC UFO Research)|
 
-
 |680800|Fayette County|IN|2|||11:00 p.m. Object, humming sound,  5 mins. Dark football shaped object<br>hovered 200 ft. over barn and projected bright bluish beam into cornfield.<br>Moved off south still projecting fan shaped beam over countryside Witnesses<br>1?(Selby) (Don Worleyfiles)|
 |---|---|---|---|---|---|---|
 |680120|Vermillion|SD|2|||Round orange-red object hovered near ground, moved abruptly to position<br>behind car, road illuminated; made repeated passes at car (Section XII, Vol. II,<br>The UFO Evidence).|
@@ -846,7 +801,6 @@ Page 1 of 105
 |||||||11:00 p.m. 15 minutes. Two men in a car stopped to rest in a field after long<br>drive. While driving into the field, with headlights on only long enough to<br>avoid obstructions, they encountered a light. Shortly after, a large crimson red|
 |680716|Indianapolis(near)|IN|2|||object hovered over trees.(MUJ,issue andpage unknown)|
 |68LateSumme|r<br>Lake Norman|NC|2||**NC**|Domed UFO near nuclearplant.|
-
 
 |||||11:00 p.m. Object, humming sound,  5 mins. Dark football shaped object|
 |---|---|---|---|---|
@@ -886,7 +840,6 @@ Page 1 of 105
 |710920|Northern|Sweden|2|10:45 p.m. Engineer Sten Ceder was driving home when his car was suddenly<br>brightly illuminated by multiple beams of light and he saw a square black<br>object race past. He was then surrounded by a perceived dense black  cloud<br>that seemed to extinguish all light.  (Flying Saucer Review Case Histories,<br>Supp. No. 10,June 1972.)|
 |711000|Florence|NC|2|6:00 p.m. Traingular Shape - black colored lights on the bottom- no other<br>lights observed approximately 300 ft across completely silent moved slowly<br>app. 30- 40 mph. No. of Witnesses: 1; Duration: 10 min. (ufoevidence.org.,<br>Unevaluated).|
 
-
 |711012|Mattawan|MI|2|A teenager, four friends, and at least one adult reported observing "a bright<br>white cloud flying in circles but traveling in a west to easterly direction" over<br>Mattawan. Witnesses estimated the object was several hundred feet wide.<br>(UFO Investigator/ Nov. 1971, page 3)|
 |---|---|---|---|---|
 |711105|Coarsegold|CA|2|About midnight a rancher and his wife observed a brilliant orange triangular-<br>shaped object with a blinking red light on top. Two more identical objects then<br>appeared alongside the first. (Los Angeles NICAP Subcommittee report filed<br>byMrs. Idabel Epperson,who interviewed the witnesses bytelephone.)|
@@ -898,7 +851,6 @@ Page 1 of 105
 |720722|St. Louis|MO|2|8:30 p.m. Sixteen witnesses. Large UFO observed over highway intersection I-<br>55 and Union Rd. by three children. KXOK received 13 calls. (SL-72, page<br>10)|
 |720731|Belleville|IL|2|9:45 p.m. 3-4 Mins. Four people observed a yellow discoid object, 50-60' in<br>diameter at 300' altitude while driving. There was an unconfirmed radar track<br>at Scott AFB.(SL-59, page 13)|
 |720801|Lebanon|IN|2|Early morning. 45-min. First observed as a triangle of lights that just hovered.<br>Object turned and flashed away at high speed. At this time there were three<br>bright orange-red lights which illuminated the "saucer" which appeared to<br>have "bat-like" wings. Observers watched with fieldglasses.(SL-60, page 9)|
-
 
 |720811|Bensonville|IL|2|5:30 a.m. "It was shaped like a football and had a rim around it." Described as<br>50' long and windowless it continued to pulsate colors. First, a bright orange,<br>then gray, then bright orange again. Estimated at 200' altitude other motorists<br>in vicinity got out of their cars and looked at the object.(SL-59, page 11)|
 |---|---|---|---|---|
@@ -913,7 +865,6 @@ Page 1 of 105
 |720829|Reading|PA|2|Three city police officers, including a sergeant, observed an oval-shaped<br>object hovering several thousand feet in the sky above Mt. Penn. (Reference:<br>UFO INVESTIGATOR,October 1972, page 3)|
 |720911|Butler|IN|2|1:55 p.m. 8-10' altitude!!! City Editor of the Aubury Evening News was in the<br>Butler Police Station when a woman walked in. She came up over the crest of<br>a high hill and there it was, about 3' above my car. It was about a car length<br>long, but perfectly round with what looked like red fluorescent paint along the<br>top,and it had four feet comingout of the bottom." .(SL-60, page 5)|
 |720913|Burlington|CO|2|A rural family, who police say are responsible people, reported that a UFO "as<br>big as a house" flew parallel to their car as they were driving down a country<br>road at night. One witness said the object landed and took off twice in a<br>nearbyfield.(NICAP UFOI,Oct 1972, page 3)|
-
 
 |721009|Vincennes|IN|2|10:00 a.m. Several area residents reported sighting a silvery, blimp-shaped<br>object high in the sky over Knox County at midmorning today, but Vincennes<br>and Knox County police said they had no clues to its identity. Meanwhile, city<br>police received a telephone can from a woman who "followed the UFO from<br>Bicknell to Vincennes." No figures were available on apparent size, speed or<br>height of the object,but all observersgave similar descriptions of its shape.|
 |---|---|---|---|---|
@@ -935,7 +886,6 @@ Page 1 of 105
 |73Summer|Littleyork|IN|2|9:30 p.m. Four people in a car were driving near Weston Lake when a bright<br>floodlight-type light was pointed at them. The object was behind the witnesses<br>and off to the right. They stopped their car and watched the object, described<br>as a "flat-bottomed catfish-shaped" object, as it passed overhead and off to the<br>right at 65-70 mph and about 100' up. Duration: 10 mins. (FI-4 /Palmiter/<br>MUFON Indiana)|
 |||||4:30 a.m. A man driving saw an object shaped like a pot (truncated cone)|
 |730614|Seville(200 miles north of)|Spain|2|flyingrapidlytoward him at low altitude|
-
 
 |||||At 9:00 p.m. Mr. & Mrs. Sanders saw a cone-shaped UFO with multicolored|
 |---|---|---|---|---|
@@ -986,7 +936,6 @@ Page 1 of 105
 |||||Several sightings of UFOs: circular copper-colored object that descended,|
 |731017|Johnson City|TN|2|hovered nearground,took off straight up|
 
-
 |||||A silver, oval-shaped object landed on C.S, Rt 29, 300 feet ahead of Paul|
 |---|---|---|---|---|
 |731017|Danielsville(Near)|GA|2|Brown's car|
@@ -1024,7 +973,6 @@ Page 1 of 105
 |||||No details but recorded as close encounter one with seven witnesses.|
 |740611|Lincolnshire|IL|2|(CUFOS)|
 
-
 |740614|Medellin Castle|Spain|2|5:30 a.m. Lasted 1-1/2 hours and was seen to the East in the direction of<br>Venus and disappeared as Venus would at sunrise. Some investigators report<br>that the witness may have been the town drunk, but here for-the-record is what<br>he reported. This man driving 200 miles north of Seville saw an object shaped<br>like a pot (truncated cone) flying rapidly toward him at low altitude (estimated<br>100 meters). (Inforespace,  No. 22, August 1975; translated from French by<br>Jacques Deschenes.)|
 |---|---|---|---|---|
 |740618|Metcalf|IL|2|4:30 a.m. Second elderly farmer watched fiery object take off from bean field.<br>(Worleyfiles)|
@@ -1039,7 +987,6 @@ Page 1 of 105
 |740924|Brunswick|ME|2|9:00 p.m. Police officers reported a brilliant elliptical object hovering above<br>the Wiscasset Nuclear Power Station. After severl minutes it rose straight up,<br>leveled off and flew away in an arc across the sky. (National Enquirer report<br>July8,1975)|
 |741004|Mt. Vernon|IN|2|8:45 p.m. Strange night close encounter with three MUFON FIs out on routine<br>SKYWATCH patrol. This report was not filed for eleven years because of the<br>nature of the incident. Witnesses feel that the UFO knew where they were and<br>was there BECAUSE they were there. See report synopsis. (UFOFC, Fran<br>Ridge files)|
 |741005|Mt. Vernon|IN|2|8:30 p.m. About same time as night before, this 3-5 minute observation of 6-<br>10 white lights in string heading south to north was logged by the<br>SKYWATCHpatrol.(UFOFC,ran Ridge files)|
-
 
 |741020|Elkhart|IN|2|9:45 p.m. Close encounter with spinning object 15-25' away from two<br>witnesses and their automobile, car engine died. See clippings (main link is<br>page 1)and   Page 2.http://www.nicap.org/741020elkhart2.jpg|
 |---|---|---|---|---|
@@ -1061,7 +1008,6 @@ Page 1 of 105
 |||||11:30 p.m. As Dale & Sheryl Ricard were driving home, a brightly lit globe<br>appeared in the sky in front of them; then it approached & paced the car at a<br>distance of 24 ft. About the size of a car, it had a flange bearing 2 red & 2<br>white lights surrounding a transparent, brightly lit dome, inside of which 3<br>dark shadowy moving figures were visible. (Humcat 1975-3 Source: New|
 |750108|Auckland|NZ|2|Zealand Spaceview,Auckland # 66  Type: A)|
 
-
 |750120|Pike|IL|2||5:00 a.m. Awakened by a brilliant red light shining in her bedroom window,<br>Marjorie Nighbert scurried  to  the  window thinking one of her neighbor's<br>houses was on fire. It wasn't a fire, but a large red blinking ball of light, larger<br>than a "washtub", moving slowly from the north in a southeasterly direction.<br>She described the object as tadpole in shape.(Skylook,newsclipping)|
 |---|---|---|---|---|---|
 ||||||8:30 p.m. A UFO was reported to the Sheriff's office by a woman who was<br>driving to work. She spotted a round object lit by white lights making a fast<br>circular motion hovernig over a house six miles southeast of town. (Reference:|
@@ -1081,7 +1027,6 @@ Page 1 of 105
 |750302|Golfo San Matias|Argentina|2||North of the Valdez Peninsula, a group of men on a fishing boat saw a bright<br>light with a definite form behind it moved horizontally through the evening<br>sky at a low altitude. (Source: Wendelle C. Stevens, Saga UFO Report, March<br>1977, p. 39).|
 ||||||A UFO reported 20 feet over highway, size of car. (NIDS, Summary Report<br>on A Wave of UFO/Helicopters and Animal Mutilations in Cascade County,|
 |750302|Mehmke Hill|MT|2||Montana 1974-1977,Frame 16 of 24 Appendix 1)|
-
 
 |750308|Elmwood|WS|2|8:00 p.m. A UFO attempted to land in front of a car with the Forster family<br>inside, while the children in the car screamed. The UFO was a disc the size of<br>a car, white in color with lights all around it, and sticklike legs or landing gear.<br>(Source: Jay Rath, The W-Files: True Reports of Wisconsin's Unexplained<br>Phenomena, p. 67).|
 |---|---|---|---|---|
@@ -1116,7 +1061,6 @@ Page 1 of 105
 |||||1:00 a.m. EST. Actual transcript: One unidentified helicopter was sighted 300<br>to 500 meters from the weapons storage area at Loring AFB, Maine. The<br>helicopter was at an altitude of 150 feet and penetrated Loring AFB.<br>(SOURCE:  42 BW CP LORING AFB 291140Z OCT 75; SAC CP OPS|
 |751029|LoringAFB|ME|2|CONTROL 291954Z OCT 75.(Actual document below. Seepage 1 & 2)|
 |751030|Wurtsmith AFB|MI|2<br>C<br>5<br>**NC**|ShinyDisc Hovers Over Restricted Area(Cat 2,9,10,11)|
-
 
 |751101|Monarch|MT|2|Time notgiven. UFO hovered 75' away,one foot offground.(NIDS UFO 92)|
 |---|---|---|---|---|
@@ -1232,7 +1176,6 @@ Page 1 of 105
 |770621|Salford and Burybtn.|UK|2|On this day a 10 meter long silver cigar shaped object followed two people<br>riding on a motorcycle between Salford and Bury. It replicated all of their<br>turns and was completely silent. It finally flew off behind a house. (Source:<br>FSR,August 1978, p10).|
 |770628|Abadan and Ahvaz btn.|Iran|2|On this night a man with a flat tire was stopped on the highway between<br>Abadan and Ahvaz, Iran when he suddenly felt heat from a "huge, bright<br>object" that was very close to him. (Source: Allan Hendry, International UFO<br>Reporter,January1981, p. 15).|
 
-
 |770700|Connersville|IN|2|Evening. Three young boys, Todd being 12-years old, were playing on the-<br>playground north of Maplewood School. But as the lights approached, not<br>changing position, they couldn't see any stars between them. The other two<br>boys fled, but Todd was entranced as this now massive triangle-shaped thing<br>came in over the trees in the east and moved overhead at, what he thought,<br>was about 150'. There was a low-toned hum as it moved at about 25-30 mph.<br>(Worleyfiles)|
 |---|---|---|---|---|
 |770701|Aviano|Italy|2|Luminous round object with dome hovered above a NATO base security zone,<br>spinning; changed color, emitted sound like swarm of bees (NICAP UFOE II,<br>NICAP UFOE II,Section II).|
@@ -1261,7 +1204,6 @@ Page 1 of 105
 |771200|NovyGeorgyIsland(near)|Russia|2|The crew of the fishing trawler Vasily Kiselev also observed something quite<br>extraordinary. Rising vertically from under the water was a doughnut-shaped<br>object. Its diameter was between 300 and 500 meters. It hovered at the altitude<br>of four to five kilometers. The trawler's radar station was immediately<br>rendered inoperative.|
 |771207|Tatapouri|NZ|2|A red, disc-shaped object came over land from the direction of the sea. It<br>followed a car with three people inside. The headlights on the car dimmed but<br>did not go out during the sighting, which ended when the UFO veered off into<br>the sky.|
 
-
 |771213|Leitchville,Victoria|AU|2|An orange-red, disc-shaped object descended over a paddock. It then emitted<br>three smaller objects that operated independently. One of these zigzagged,<br>abruptly shot up to higher elevation, then descended again. The UFOs<br>appeared to signal back and forth. Soil and grass samples collected from a<br>circle of burnt grass found on the ground reveal the burn marks were caused<br>byan electrical discharge.|
 |---|---|---|---|---|
 |771216|Uzes(just north of)|France|2|On a highway just north of Uzes witnesses on two separate motorbikes both<br>had their bikes stall in the presence of a Saturn-shaped UFO with a red ring<br>around it.|
@@ -1272,7 +1214,6 @@ Page 1 of 105
 |780106|Santo Antonio de Caparica,<br>Estremadura|Portugal|2|Two men leaving a beachfront cafe saw a bright bluish light flying low over<br>the ocean descend at a steep angle at high speed. The light then stopped, and<br>descended more slowly into a wooded area next to a nearby campground. Both<br>men ran into the woods, which were now illuminated by a bluish glow. Upon<br>entering a clearing, they saw a 2.1 meter tall human-like figure, standing eight<br>meters awayfrom them.|
 |780110|Grafton,New South Wales(near)|AU|2|A 25-year-old man observed two irregularly shaped bright yellow objects in<br>the night sky while driving.One of the objects approached and appeared to<br>slowly move down a mountainside. It seemed to periodically issue a "shower<br>of sparks". This initial sighting lasted for about 20 minutes. The man then<br>drove on but had difficulty recollecting the next part of his journey. Some 30<br>minutes later he observed a very bright object that looked like a "chicken<br>coop" at a place called Bakers Creek Falls, near Armidale, New South Wales.<br>The object was on theground,stationaryfor 10 minutes,and then it moved.|
 |780110|Chicago|IL|2|A 31-year-old paramedic was driving to pick up her husband (a policeman)<br>from work when the 3-year-old son drew her attention to a "moving star"<br>nearly overhead. At destination a few seconds later she noted a silver disc-<br>shaped object which reversed direction, moved forward again and moved off<br>behind buildingto which she wasparked.|
-
 
 |780127|Fordsham,Cheshire County|UK|2|Four men were out in a field by the River Weaver when they sighted a silvery<br>balloon-like object float down along the course of the river and land on the<br>bank. It emitted a strong purplish glow that made it hard to look at. Two<br>figures of normal height emerged. They wore silvery suits and had miner’s<br>lamps on their heads, and these glowed purple. Cows on a nearby field seemed<br>to become paralyzed and unable to move. Using a metal cage, the UFOnauts<br>penned in one cow and seemed to measure it.|
 |---|---|---|---|---|
@@ -1286,8 +1227,6 @@ Page 1 of 105
 |780407|Evansville|IN|2|Three boys saw two lights. Then they could see four lights; two in front and<br>two in the back. Then a blue light appeared between the two lights in the rear,<br>and flashed about 7 or 8 times. Each flash was accompanied by a beep, then<br>the blue light stayed on. The object was about as big as a jet and<br>approximately200-300' high and about 70yards from the witnesses.|
 |780502|Escazu|Costa Rica|2|A 10 year-old boy was out playing, saw a cat and ran to a field when he<br>suddenly noticed a hovering silvery disc-shaped object that was about 15<br>meters in diameter, and it was hovering at about 200 meters above the ground<br>with a slight wobbling motion. He watched as a mist-like vapor assumed the<br>shape of a human-like figure that remained suspended above the ground. The<br>figure was about 170 meters tall. The cat also apparently observed the<br>spectacle, since the animal's fur stood on end and it quickly scurried from the<br>scene|
 
-
-
 |780510|Pelotas,Rio Grande do Sul|Brazil|2|The witness was walking home alone when he observed a very bright object in<br>the sky that began to descend at a high speed. The object came low over a<br>nearby fenced field, and he could now see that it was a shiny circular metallic<br>craft within a fiery ball of flames. The area around the witness seemed to<br>darken, and he felt compelled to walk towards the fence. He was quickly<br>grabbed bytwo short humanoids who wore shinywhite tight fittingsuits.|
 |---|---|---|---|---|
 |780517|Emilcin|Poland|2|A woman cooking heard a sound like thunder which seemed to be coming<br>from the ground. A short time later her son Adas came inside to tell her that he<br>had seen a box-shaped aircraft,like "a little house," flylow over their barn.|
@@ -1300,8 +1239,6 @@ Page 1 of 105
 |780704|Schaumburg|IL|2|34-year old school principal watched a distinctly outlined metallic sphere the<br>size of airplane rush in from the East (Chicago) at speed faster than a/c<br>exceptionally high. Object stopped dead over his house and remained<br>stationaryfor 2-3 minutes.|
 |||||A motorist saw a sharp white gleam of light some 300 meters ahead on the<br>road. As he came to the curve, he saw that the gleam came from a mass<br>approximately 5 meters in height. He can not observe the base of the object,<br>which is below the side of the road. The top was rounded in the form of a<br>dome, surmounted by a white light. As he drove by he saw through a<br>transparent wall in the UFO numerous human like figures wearing helmets and|
 |780708|Lempdes,Puy-de-Dome|France|2|tight-fittingsuits. Ground traces were found at the site.|
-
-
 
 |780711|Can Cifre,Ibiza|Spain|2|Two young boys were playing in a tree and heard a loud noise coming from<br>the nearby woods. They were confronted by a strange robot-like being. As<br>they ran to town they were chased by a bright blue light most of the way.<br>Strange tracks were later found at the site of the encounter.|
 |---|---|---|---|---|
@@ -1320,7 +1257,6 @@ Page 1 of 105
 |||||Two very bright but distant lights approached four witnesses, then moved<br>toward them, hovering within 500-600 over some power lines. All natural|
 |78Fall|Waterford|OH|2|sounds stopped at thispoint.|
 
-
 |780901|Llanerchymedd,Anglesey,Wales|UK|2|several villagers including a man hunting rabbits watched a bright white light<br>descend slowly behind a new housing estate. Other independent witnesses saw<br>a large silvery sphere above a field, and watched the cows panic and<br>neighborhood dogs start barking furiously. A woman and her young daughter<br>looked out and saw three tall men in gray uniforms with caps or helmets<br>attached to their suits walk across a field.|
 |---|---|---|---|---|
 |780902|San Michele|Italy|2|A man heard a hissing sound and saw a metallic-looking cigar-shaped object<br>about 10 meters long rising from a maize field. An area about 3 x 7 meters<br>was found in the field whereplants were bent and dehydrated.|
@@ -1330,7 +1266,6 @@ Page 1 of 105
 |780925|Greenfield|IN|2|Three woman observed an object coming down from the sky into the field.<br>Dog barked. UFO was oblong, very, very huge with a kind of greenish-gray<br>color. It had three lights, one red and two white. No sound and it moved flying<br>sideways behind the barn and then took off flying frontways. 140' imprint left<br>in soybean field.|
 |780928|Omaha|NE|2|Two twenty-year-old female steel company employees were driving in a<br>residential area when they drove by a dark, cone-shaped UFO with three white<br>rotating lights on the underside. The tape cassette in the VW car's tape player<br>erased as the car drove close to the object, but other cassette tapes in a<br>cardboard box on a car seat were undamaged.|
 |781025|Tagliocozzo,Abruzzi|Italy|2|A 51-year-old farmer name Giovanni was searching for a stray cow in the hills<br>near his home when he came to an open field and spotted a large light brown<br>object shaped like a shoeshine box on the ground. Lighted windows<br>surrounded the craft. He approached to within three feet and saw six to seven<br>humanoid beings inside.|
-
 
 |781030|Carmo Da Cachoeira,Minas Gerais|Brazil|2|Some men were traveling by Jeep on their way to a local farm when suddenly<br>an unknown force halted the vehicle in its tracks, then pulled it backwards into<br>the mud on the side of the road. The UFO flew over them at very low altitude<br>and then descended to hover a few meters away from the witnesses. The light<br>from the object was so bright that it temporarily blinded the three young<br>people. The older man nearly fainted from fright. After awhile they began to<br>hear what seemed to be human voices coming from the object, but the voices<br>spoke in an unknown language. The terrified witnesses began screaming for<br>help because they began to feel a bizarre effect: all three felt as if they were<br>"floating."|
 |---|---|---|---|---|
@@ -1345,7 +1280,6 @@ Page 1 of 105
 |781203|Leme|Brazil|2|A brightly lit globular shaped object was seen flying at a low altitude over<br>Leme. Several moving figures could be seen moving inside through a large<br>opening.|
 |||||In the isolated taiga in the Amur region of Siberia a metallic UFO shaped like<br>a mushroom was found apparently having crashed. The body of a short dwarf-<br>like humanoid was found inside, which was delivered for autopsy to the|
 |781206|Siberia(Amur region of)|Russia|2|scientific research institute in Novosibirsk.|
-
 
 |||||A seven-meter diameter domed disc hovered over a road in Portegrandi. It had|
 |---|---|---|---|---|
@@ -1364,7 +1298,6 @@ Page 1 of 105
 |||||A UFO with bright red lights suddenly appeared and started to circle the car|
 |781214|Sarandi del Yi|Uruguay|2|driven byMr. La Bandera and his twopassengers.|
 
-
 |781215|Catania|Italy|2|Two young boys were playing in a yard on the island of Sicily, near a large<br>TV antenna. The sky darkened and then a large disc-shaped craft approached<br>and tilted at an angle, just above the TV antenna. A bright beam of light shot<br>out of the opening and a strange, 1.5 meter tall  monster descended within the<br>beam. The being was described as "ugly" with two large eyes and two antenna-<br>like protrusions on its head. A second similar being reportedly descended<br>carryinga "laser" typegun and shot at a rock causingit to burn and explode|
 |---|---|---|---|---|
 |781216|Francavilla|Italy|2|A college coed saw an ovoid UFO surrounded by a white mist. It descended<br>onto the surface of the sea and became a very bright flourescent white light<br>that reflected off the surface of the water. She next noticed two short figures<br>standing in the garden at the adjacent apartment. They were very thin with<br>large squarish heads and large feet. Both were wearing dark gray tight-fitting<br>uniforms.|
@@ -1380,7 +1313,6 @@ Page 1 of 105
 |790108|Rome City|IN|2|of white,red,andgreen.|
 |||||In the Tuscany region of Italy a 40-meter wide domed disc with an antenna<br>flew over a farm at only ten meters above the ground. The farm animals were<br>panicked and a tree bent over as the object passed. (Source: Maurizio Verga,|
 |790108|San Croce Sull'Arno|Italy|2|ITACAT Italian UFO catalogue).|
-
 
 |790108|Tunis|Tunisia|2|A group of people witnessed a small disc, about 1.5 meters in size, hovering<br>near a lake for 10 minutes. It then shot away and was gone in a split second.<br>(Sources: Lumieres dans la Nuit,February1979)|
 |---|---|---|---|---|
@@ -1398,7 +1330,6 @@ Page 1 of 105
 |||||Ernaldo Camusoni, age 49, was clearing an overgrown field at the entrance to<br>a farm in Serodino late in the evening when everything became illuminated<br>behind him, turning the darkness into day. When he turned around he saw an<br>approaching object land 40 meters away from him. As he approached the<br>object, he saw a strange luminous figure emerge from the rear of the craft. The|
 |790226|Serodino,Santa Feprovince|Argentina|2|whole encounter lasted five minutes. Ground traces were found the next day.|
 
-
 |790302|Rivera|Uruguay|2|People watched an ovoid object dive at a truck and circle a radio tower. The<br>encounter lasted for a few minutes; helmeted figures were reportedly seen<br>onboard the craft.|
 |---|---|---|---|---|
 |790306|Westminster|SC|2|Dome-shaped object skimmed tree-tops, moved up and down, illuminated<br>area. Similar object hovered over highway, swept area with light beam<br>(section VI).|
@@ -1415,7 +1346,6 @@ Page 1 of 105
 |||||Members of a rock band practicing in a barn stepped outside to watch an ovoid<br>shaped object hovering low over the containment building and smokestack of<br>the Carolina Power & Light nuclear power plant one half mile away to their|
 |790612|Pine Ridge|SC|2|northeast.|
 
-
 |790618|Mirassol,Sao Paolo State|Brazil|2|Sr. A. Ferreira was returning home from his job as a security guard when a<br>metallic oval-shaped craft landed on three legs near his home. Three<br>humanoids came out of the craft and paralyzed him with red beams of light,<br>from boxes that they carried on their chests. These humanoid beings also<br>carried boxes on their backs and had an insignia on their chests. He was<br>floated onboard the craft alongside and once inside he believed hepassed out.|
 |---|---|---|---|---|
 |790619|Rauma|Finland|2|A man and a woman saw a silvery object with a dome on top emitting a blue<br>beam of light into a nearby forest. The woman went to investigate, and saw<br>the object, which was about one meter in diameter, at close range. Inside the<br>dome were two very small creatures with large eyes and frog-like skin. When<br>she started to touch the object, she was temporarily blinded by a bright light<br>and the craft sped away.|
@@ -1430,7 +1360,6 @@ Page 1 of 105
 |790804|Canoga Park|CA|2|Large, glowing disc with bubble-like dome on top, two humanoid beings<br>visible through transparent dome(section XII).|
 |||||Silvery cigar with orange light and square windows approached, hovered, and|
 |790829|Ernestowo|Poland|2|finallysped awayover horizon(section IX)|
-
 
 |||||witness was out picking mushrooms and saw a landed UFO which effected the|
 |---|---|---|---|---|
@@ -1482,7 +1411,6 @@ Page 1 of 105
 |||||A silent, fifteen-meter diameter round object hovered only 500 feet away. A|
 |800706|Bear River,Nova Scotia|CAN|2|<br>doghid in fear. A six-meter longindentation was discovered on theground.|
 
-
 |800716|Pecos|NM|2|A Civil Air Patrol cadet along with several other witnesses observed a dull<br>metallic, circular object maneuvering near Pecos, New Mexico. The cadet got<br>closer to the object after it landed in a nearby clearing and took some<br>photographs. He then observed a human looking figure dressed in a metallic<br>suit emerge from the object and walk a few feet awayfrom it.|
 |---|---|---|---|---|
 |800718|Pine Bush|NY|2|Seven delta-shaped objects cavorted and landed at 10:15 p.m. in Pine Bush.<br>Ellen Crystal approached them in her car, and they in turn took off and paced<br>her car.|
@@ -1497,7 +1425,6 @@ Page 1 of 105
 |||||A young man had a close encounter with a saucer-shaped object with a row of<br>rectangular windows around the circumference, and was struck by a light<br>beam on the chest and felt paralyzed. Perceived communication, apparent|
 |801204|Foxboro|MA|2|abduction,burn marks on chest correspondingto light beamposition.|
 
-
 |||||Over 40 people in the southeastern part of London, England saw a UFO hover,|
 |---|---|---|---|---|
 |801215|London|UK|2|divide intopieces,re-group,dart a short distance,and then shoot straight up.|
@@ -1511,7 +1438,6 @@ Page 1 of 105
 |810215|Franklin|OH|2|2:00 AM. A brilliant white light that began filling her room awakened the<br>witness. She got out of bed and through her window saw a bright hovering<br>disc shaped object. Under hypnosis she recalled being taken onboard by<br>several seven-foot tall humanoids withpointed chins andyellow cat like eyes|
 |810218|Manzano Amargo,Neuquen|Province<br>Arg|2|Jose Fermin Albornoz, an illiterate shephard, awoke at 4:00 a.m. to the sounds<br>of his animals causing a commotion. Looking out from his hut he saw a<br>"beautiful" blue light hovering over a field about 20 meters away. His animals<br>were effected and he recalled an abduction experience.|
 
-
 |810300|Birstall West Yorkshire|UK|2|Late night, Jane Murphy had gone to bed late when she suddenly woke up<br>standing in a field feeling very cold and wet. She then noticed a huge metallic<br>object hovering over the field, suddenly a group of figures, as many as 10<br>approached her. When she woke up she was on a bed in a strange room.<br>Several figures were around her communicating via telepathy telling her to<br>look at them. One of the entities was seven-foot tall, human looking with<br>totallyblack eyes.|
 |---|---|---|---|---|
 |810300|Algeciras(near)|Spain|2|10:30 AM. A truck driver was delivering produce to a nearby village when he<br>noticed strange lights on a nearby field behind a row of eucalyptus trees. As<br>the witness entered the field he spotted a large metallic dome shaped craft on<br>the ground about 50 yards away. The object seemed to be supported by three<br>"telescopic" legs like protrusions. He then noticed several man-like figures<br>sitting behind the windows, these were human like, wore helmets and brown<br>uniforms.|
@@ -1521,7 +1447,6 @@ Page 1 of 105
 |810330|Alton|IL|2|Huge bright light went to very dim, had lights on the bottom as it hovered over<br>trees for ten minutes. Object moved towards witnesses at about 10 mph. Frogs<br>stopped croakingand dogs began barkingexcitedly|
 |810401|Mount Vernon|OR|2|7:30 PM. The main witness and a friend were driving back home when they<br>noticed three bright lights above the highway. As they approached the top of a<br>hill another larger light appeared. The witness pulled off to the side of the road<br>and then saw a huge lighted bowl shaped object. They both attempted to leave<br>the area but they apparently went into a trance and lost consciousness. The<br>next thing they remembered was sitting in their vehicle and noticing<br>something moving quickly away from the car, moments later a flash of light<br>shot upinto the sky|
 |810412|Goodhue|MN|2|Two-foot diameter aluminum-like disc hovered a few feet off road about 40<br>feet away; climbed rapidly through sky and disappeared in distance (section<br>IV).|
-
 
 |810415|Mount Sunapee|NH|2|A huge metallic triangular object with several red lights on the sides and very<br>bright white light on the leading edge flew over Mount Sunapee, New<br>Hampshire. It flew very low to the ground, and passed over a car flying off to<br>the west.|
 |---|---|---|---|---|
@@ -1536,7 +1461,6 @@ Page 1 of 105
 |810606|Little Rock|AK|2|Two teenagers in Little Rock saw a small, four-foot long rectangular UFO and<br>a small disc cavorting over a backyard garage and shed. They came very close<br>and the leaves on some trees were withered.|
 |810613|Chia-Li|Taiwan|2|12:20 AM. A spinning transparent cone, 3 meters in length, touched down on<br>the ground in Chia-Li, Taiwan. It expelled a mist, then took off and shot away<br>to the north. (Source: Paul Dong and Wendelle Stevens, UFOs over Modern<br>China, p. 272).|
 
-
 |810711|Port Byron|IL<br>2|10:30 PM. 5-1/2 mins duration. Girl Scout supervisor at camp headquarters<br>suddenly hears his dog barking in a warning manner. The witness moves to an<br>unobstructed view of the pool and notices the pool lights are not on. Instead,<br>directly above the pool, and higher than the regular lights, is a brilliant light.<br>Suddenly the lights go out. He hears a whirring noise that rises in pitch as it<br>apparently rises into the sky. When he turns on the lights he noticed the pump<br>is not runningand the water level is down three feet.(IUR-3,6)|
 |---|---|---|---|
 |810712|South Canterbury|NZ<br>2|Brightly lighted, dome-shaped object with windows approached, turned,<br>followed car,bright illumination. Object finallyshot away (section I).|
@@ -1549,7 +1473,6 @@ Page 1 of 105
 |810900|Dusheti,Georgia|Russia<br>2|In the evening the main witness was coming back from school when she saw a<br>man pointing up to the sky. She looked up to see a ball shaped object about 3<br>meters in diameter slowly descending over them. The object stopped at about<br>5 meters above the pair. It was described as white in color with some visible<br>figures on its surface.|
 ||||Midnight the witness was vacationing in the area and had camped on the south<br>side of the lake. While he slept that night a very loud noise awakened him,<br>looking out of the tent he saw a bright sphere descending rapidly overhead.<br>Through an open port he was briefly able to see a humanoid figure apparently|
 |810900|Meinau Island,Bodensee|Germany<br>2|wearingagreen outfit.|
-
 
 |810912|Trino Vercellese,Piemonte|Italy|2|A man saw a bright football-shaped light that appeared to descend into the<br>thick woods. When he arrived he was overcome by a strange malaise, and<br>soon saw a reddish orange yellow light floating about 100 meters away.<br>Terrified,Cavallo felt himself beinglevitated uptowards the light.|
 |---|---|---|---|---|
@@ -1564,7 +1487,6 @@ Page 1 of 105
 |811219|Areal|Brazil|2|Silo-shaped object swooped over vehicle, blocked road ahead of car. (Volume<br>II,The UFO Evidence,Section XII).|
 |||||Two boys playing in a snow fort behind their house heard a humming sound<br>then saw a lighted disc shaped craft with red lights shining on its top and<br>multicolored lights on the bottom fly overhead and disappear from sight. They<br>saw a four-foot tall human like figure float over a nearby fence and come|
 |811229|Brooklyn|MI|2|towards them.|
-
 
 |820000|Voronezh(near)|Russia|2|10:00 PM+. Two local militia sergeants were driving a "UAZ-469" vehicle<br>(Russian patrol jeep) in an area about 10-15 kilometers from the city when<br>suddenly they saw a very bright beam of light shining down to earth from<br>somewhere in the sky. The beam of light appeared to be scanning the surface<br>of the ground, and every blade of grass appeared to be lit by it. Several<br>seconds later a hatch opened on the hull of the craft and several tall (about 3-4<br>meters in height) humanoids exited the object and went to a nearby field. The<br>men could only speak in stuttering voices. At first they were subjected to<br>alcohol tests but itproved negative,both were then sent to a mental hospital.|
 |---|---|---|---|---|
@@ -1582,7 +1504,6 @@ Page 1 of 105
 |||||A large disc with a dome on top flew over the witness's car and shone a beam<br>of light onto the ground. The UFO came very near the ground and may have<br>landed temporarily, then rose up and flew off over the witness's house and out|
 |820225|Saltsburg|PA|2|of sight.|
 
-
 |820522|Cleveland|TX|2|Diamond-shaped object with body lights, bright "headlights," flew overhead,<br>seen clearlyinpolice spotlight. Abnormal silence.(section V).|
 |---|---|---|---|---|
 |820300|Springfield|MO|2|The witness was traveling in her car when she suddenly lost control of the<br>steering. She felt her vehicle being pulled by an unknown force towards a light<br>that was hovering at tree top level straight ahead. Soon she found herself in a<br>clearing in a wooded area. Nearby sat a silvery metallic disc resting on three<br>legs.|
@@ -1595,7 +1516,6 @@ Page 1 of 105
 |820330|Charlottesville|VA|2|11:15 PM. An ovoid or "submarine"-shaped object flew over a car. It then<br>hovered over the road, made a U-turn, and then paced the car for 15 blocks. It<br>flew awaytoward the north.|
 |820400|Sedona|AZ|2|Nancy and her daughter were in a camping tent in Fey Canyon, her baby<br>granddaughter was also with her. That night she saw a lighted disk and a small<br>entityentered the tent andgrabbed her arm. All three were abducted.|
 |820400|V(near)|Denmark|2|A lone witness out for an early morning walk spotted a large shiny silver oval<br>shaped craft on the ground on a nearby field. Next to the object stood two<br>short man-like figures, described as very thin, with long arms, and elongated<br>eggshaped heads.|
-
 
 |820403|Bolingbrook|IL|2|A woman schoolteacher in Bolingbrook was awakened by a high pitched<br>sound "like a blender running in a box." She looked out at the cloudy, windy<br>and cold weather conditions in her residential neighborhood and saw a bright<br>blue domed disc-shaped object land next to somepower lines.|
 |---|---|---|---|---|
@@ -1613,7 +1533,6 @@ Page 1 of 105
 |||||A young woman was awakened by a voice slowly calling her name. When she<br>got up from bed she saw a large glowing object outside her window. She saw<br>two man-like figures staring at her from inside the craft, and a small table|
 |820603|Brooklyn|NY|2|inside the object.|
 
-
 |820700|Mersin|Turkey|2|A lone witness reported seeing a 15-meter diameter disc-shaped object<br>hovering at about 100 meters from the ground. Through an apparent opening<br>he saw several short helmeted humanoids moving about in stiff mechanical<br>movements resemblingthose of robots.|
 |---|---|---|---|---|
 |820720|Vejer de la Frontera,Cadiz|Spain|2|A a local cattleman walked to what he thought was a tanker truck a hundred<br>meters away, but when he got to about 30 meters away from it he saw two<br>huge human-like figures standing in the middle of the road. The beings then<br>walked back to the object as if in slow motion. They entered the object<br>through an open hatch, which took off silently towards the north. Ground<br>traces were reportedlyfound at the site.|
@@ -1624,7 +1543,6 @@ Page 1 of 105
 |820900|Corby|UK|2|Late night. Ros Reynolds and her boyfriend were driving to visit friend when<br>their vehicle was suddenly engulfed in light and an object then flew over<br>them. The object then began to follow the car, traveling alongside them.<br>Suddenly the car engine went dead, the car stopped and then she went blank.<br>She could only remember getting back in the car and by the time she arrived at<br>her friends theyhad lost nearlythree hours.|
 |820900|Girard|PA|2|A man driving around dusk on the I90 road saw an object hovering above the<br>tree line. The craft was wedge shaped and triangular from below. His vehicle<br>engine ran rough then stalled, and the lights inside flashed as the object<br>approached. He was able to see two figures that seemed clothed in silver like<br>material.|
 |821000|Des Moines(near)|IA|2|Looking out the window he was able to see glowing green colored disc shaped<br>craft hovering above the barnyard. On the ground below several small<br>shadowy figures could be seen moving around. Suddenly thee of the short<br>figures appeared at the bedroom door. The beings took the witnesses by their<br>hands and led them to the hoveringdisc shaped object at the orchard.|
-
 
 ||||||Wedge-shaped object with body lights hovered low over reservoir, lights<br>reflecting in water; instant relocation, red light beam shone on house, then on|
 |---|---|---|---|---|---|
@@ -1641,7 +1559,6 @@ Page 1 of 105
 |830226|Kent Cliffs|NY|2||A mother and daughter named O'Driscoll, driving near the frozen White Pond<br>in Kent Cliffs saw a silent, multi-colored 200-300 foot wide boomerang-<br>shaped object with many lights, at a minimum distance of 100 meters, which<br>seemed to respond to their thoughts. Their car radio experience RF<br>interference.|
 ||||||Evening. Two witnesses driving in Careme encountered sudden fog, and then<br>a huge disc-shaped UFO. Their car turned unaccountably onto an unknown<br>dirt road, and they had a possible missing time experience. The entire|
 |830326|Careme,Tarn-Garonne|France|2||<br>experience lasted 50 minutes.(Source: Lumieres dans la Nuit,issue 317).|
-
 
 |830428|Huepul|Chile|2|A UFO came along and flew over a soccer match in progress in Huepul, Chile<br>at only 5 meters above the field. It stopped the game as the 200 people present<br>stared at the incredible sight before them. (Source: FSR, December 1983, p.<br>8).|
 |---|---|---|---|---|
@@ -1665,7 +1582,6 @@ Page 1 of 105
 |||||3:00 AM. EST. In the witness's bedroom a short humanoid pointed a beam at<br>the witness in bed. When the being had left a three-foot long by 18" cylinder<br>shot straight up into the sky outside. (Source: MUFON UFO Journal, August|
 |840108|Framingham|MA|2|1991).|
 
-
 |840108|Cozad(outside)|NE|2|3:15 AM. CST. On Interstate 80 three people driving in a van outside Cozad<br>saw a 100-foot diameter disc hover 80 feet over the highway. It was blazingly<br>brilliant and had more than 15 colored circular lights around the rim. They<br>heard an intermittent beepingon the van's CB radio.|
 |---|---|---|---|---|
 |840109|Capron|IN|2|6:30 AM. While driving his truck down a country road, the witness described<br>the object as looking like a football turned up on end, metallic-grey in color,<br>about 150 feet tall and moving about 50 feet off the ground and about 100 feet<br>from his vehicle.|
@@ -1681,7 +1597,6 @@ Page 1 of 105
 |840127|KingOf Prussia|PA|2|about a 45 degree angle|
 |||||6:30 PM. A young couple sighted an orange ball descending through the cloud|
 |840128|Flemington|NJ|2|layer and appeared to land on a ridge behind the tree line.|
-
 
 |||||1:00 AM. Mr. Jonsson was driving home when he saw a disc-shaped object 80|
 |---|---|---|---|---|
@@ -1700,7 +1615,6 @@ Page 1 of 105
 |||||5:30 PM. A silver colored, 150 foot long, bulbous-shaped object with a long<br>tail hung in the sky, rocking back and forth 80 feet above the ground over a<br>garden in Blairgowrie, The Orkney Islands, Scotland. Mrs. Freeman's dog<br>cowered, and she was temporarily blinded by a ball of light from the object<br>that struck her and entered her body, and she felt the warmth emitted by it but|
 |840425|The OrkneyIslands|Scotland|2|at the same time felt a sensation of calm.|
 
-
 ||||||9:55 PM. Structural details of a UFO were observed by three witnesses in a|
 |---|---|---|---|---|---|
 |840425|Napa|CA|2||car as the UFO passed over them at 100 feet while they were driving down<br>American Canyon Road in Napa,California.|
@@ -1717,7 +1631,6 @@ Page 1 of 105
 |841023|Tyrone(north of)|PA|2||8:30 PM. A disc-shaped object with an amber light on the bottom and red<br>lights in a circle on topof the disc buzzed a witness drivingin a car|
 ||||||Diamond-shaped object, blue & white. One humanoid four feet tall, large<br>head, large eyes, slender arms. Occupant outside of hovering object.<br>Approached farm. Stood in light for ten minutes, returned to craft and|
 |841024|Park Rapids|MN|2||departed.(Humrep,Molon)|
-
 
 |841126|Gloucester|MA|2||6:15 PM. A UFO seen by Mr. & Mrs. Hoel in Gloucester, Massachusetts<br>seemed to respond to their comments while flying over Magnolia Bay. The<br>dark triangular object, 150 feet wide, with a canopy underneath, flew at 125<br>feet altitude andpassed over Magnolia Bayand surroundingtrees|
 |---|---|---|---|---|---|
